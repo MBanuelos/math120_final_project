@@ -31,11 +31,11 @@ python_final_project/
 ### Local Execution
 1. Clone this repository:
    ```bash
-   git clone https://github.com/yourusername/python_final_project.git
+   git clone https://github.com/MBanuelos/math120_final_project.git
    cd python_final_project
    ```
 
-2. Install required packages:
+2. Install required packages (if needed):
    ```bash
    pip install pandas matplotlib numpy jupyter
    ```
