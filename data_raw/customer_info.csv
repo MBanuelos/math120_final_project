@@ -1,0 +1,16 @@
+customer_id,name,age,email,city
+C001,John Smith,28,john.smith@email.com,New York
+C002,Jane Doe,35,jane.doe@email.com,Miami
+C003,Bob Johnson,22,bob.j@email.com,Boston
+C004,Alice Brown,31,alice.brown@email.com,Los Angeles
+C005,Charlie Wilson,45,charlie.w@email.com,Chicago
+C006,Diana Lee,29,diana.lee@email.com,Atlanta
+C007,Frank Miller,38,frank.miller@email.com,Philadelphia
+C008,Grace Taylor,26,grace.t@email.com,Seattle
+C009,Henry Davis,33,henry.davis@email.com,Detroit
+C010,Ivy Chen,27,ivy.chen@email.com,Houston
+C011,Jack White,41,jack.white@email.com,Washington
+C012,Kelly Green,24,kelly.green@email.com,Phoenix
+C013,Leo Black,36,leo.black@email.com,Minneapolis
+C014,Mia Gray,30,mia.gray@email.com,Orlando
+C015,Nick Blue,39,nick.blue@email.com,Portland
